@@ -1,0 +1,22 @@
+RYANGAU MUSIKSCHULE
+
+Vorschau
+ZIP vollständig entpacken und index.html öffnen. Die fünf HTML-Dateien
+im selben Ordner lassen. Auf dem Handy funktioniert die verlinkte
+Browser-Vorschau direkt. Alle Seiten bringen ihr Styling mit. YouTube
+und Instagram benötigen Internet. Das Kontaktformular benötigt JavaScript und eine eingerichtete E-Mail-App.
+
+Kontakt über die E-Mail-App
+Nach „E-Mail senden“ öffnet das Gerät einen vorausgefüllten Entwurf an
+ryan.derama@hotmail.com. Der Entwurf enthält Name, E-Mail-Adresse,
+Telefonnummer, Thema und Nachricht. Je nach Geräteeinstellung öffnet
+sich direkt die Standard-Mail-App oder das Gerät zeigt eine App-Auswahl.
+Die Person schickt den Entwurf in ihrer Mail-App ab. Die Website
+benötigt für diesen Ablauf weder einen Formular- noch einen Mailserver.
+
+Vor Veröffentlichung
+Unterrichtsort und gewünschte Domain bestätigen. Bildfreigabe klären.
+Die Diplomdaten stehen als Text auf der Seite. Die Diplomfotos sind
+noch nicht eingebettet. Die Anbieterangaben im Impressum bestätigen und Datenschutzhinweise ergänzen und noindex aus den fünf HTML-Dateien entfernen.
+Auf dem Handy prüfen, ob der Entwurf in der eingerichteten Mail-App
+geöffnet wird. Die Absenderadresse ergibt sich aus dem dort gewählten Konto.
